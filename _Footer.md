@@ -1,1 +1,1 @@
-For consulting/training assignments, you can reach me @ jegan@tektutor.org
+For consulting/training assignments, you can drop an email to jegan@tektutor.org
