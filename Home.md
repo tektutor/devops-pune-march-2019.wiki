@@ -1,13 +1,12 @@
-Welcome to the devops-pune-march-2019 wiki!
+Welcome to the **devops-pune-march-2019 wiki!**
 
-You can check my blog for useful Docker and Other topics
+**You can check my blog for useful technical articles**
 http://tektutor.org/blog
 
-You may also subscribe to my YouTube channel below
+**You may also subscribe to my YouTube channel below**
 https://www.youtube.com/user/BulletJegan/videos
 
-You can install Docker latest version on Ubuntu with the below commands
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+**You can install Docker latest version on Ubuntu with the below commands**
 sudo apt-get update
 sudo apt-get install \
     apt-transport-https \
@@ -23,8 +22,7 @@ sudo add-apt-repository \
 sudo apt-get update
 sudo apt-get install docker-ce
 
-You can install Docker latest version on CentOS with the below commands
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+**You can install Docker latest version on CentOS with the below commands**
 sudo yum install -y yum-utils \
   device-mapper-persistent-data \
   lvm2
@@ -33,59 +31,45 @@ sudo yum-config-manager \
     https://download.docker.com/linux/centos/docker-ce.repo
 sudo yum install docker-ce
 
-Listing docker images
-+++++++++++++++++++++
+**Listing docker images**
 docker images
 
-Deleting a docker image
-+++++++++++++++++++++++
+**Deleting a docker image**
 docker rmi ubuntu
 
-Pulling/Downloading a docker image from hub.docker.com docker remote registry
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+**Pulling/Downloading a docker image from hub.docker.com docker remote registry**
 docker pull hello-world
 
-Creating a new container in the foreground mode
-+++++++++++++++++++++++++++++++++++++++++++++++
+**Creating a new container in the foreground mode**
 docker run -it --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash
 
-Creating a new container in the background/daemon mode
-++++++++++++++++++++++++++++++++++++++++++++++++++++++
+**Creating a new container in the background/daemon mode**
 docker run -dit --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash
 
-Listing only currently running containers
-+++++++++++++++++++++++++++++++++++++++++
+**Listing only currently running containers**
 docker ps 
 
-Listing only currently running container ids
-++++++++++++++++++++++++++++++++++++++++++++
+**Listing only currently running container ids**
 docker ps -q
 
-Listing all containers including the exited ones
-++++++++++++++++++++++++++++++++++++++++++++++++
+**Listing all containers including the exited ones**
 docker ps -a
 
-Listing all container ids including the exited ones
-+++++++++++++++++++++++++++++++++++++++++++++++++++
+**Listing all container ids including the exited ones**
 docker ps -aq
 
-Finding the IP adress of a container
-++++++++++++++++++++++++++++++++++++
+**Finding the IP adress of a container**
 docker inspect ubuntu1 | grep IPA
 docker inspect -f {{.NetworkSettings.IPAddress}} ubuntu1
 
-Building a docker image from a Dockerfile
-++++++++++++++++++++++++++++++++++++++++++
+**Building a docker image from a Dockerfile**
 docker build -t tektutor/ansible-ubuntu .
 
-Deleting a currently running container graciously
-+++++++++++++++++++++++++++++++++++++++++++++++++
+**Deleting a currently running container graciously**
 docker stop ubuntu1 && docker rm ubuntu1
 
-Deleting multiple containers graciously
-+++++++++++++++++++++++++++++++++++++++
+**Deleting multiple containers graciously**
 docker stop $(docker ps -q) && docker rm $(docker ps -aq)
 
-Deleting an image
-+++++++++++++++++
+**Deleting an image**
 docker rmi hello-world
