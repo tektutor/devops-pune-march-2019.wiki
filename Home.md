@@ -1,6 +1,6 @@
-**Welcome to the devops-pune-march-2019 wiki!**
+# **Welcome to the devops-pune-march-2019 wiki!**
 
-**You can check my blog for useful technical articles**<br>
+**You can check my blog for useful technical articles here**<br>
 http://tektutor.org/blog
 
 **You may also subscribe to my YouTube channel below**<br>
@@ -8,17 +8,17 @@ https://www.youtube.com/user/BulletJegan/videos
 
 **You can install Docker latest version on Ubuntu with the below commands**<br>
 
-sudo apt-get update<br>
-sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common<br>
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -<br>
-sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"<br>
-sudo apt-get update<br>
-sudo apt-get install docker-ce<br>
+1. sudo apt-get update<br>
+1. sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common<br>
+1. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -<br>
+1. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"<br>
+1. sudo apt-get update<br>
+1. sudo apt-get install docker-ce<br>
 
 **You can install Docker latest version on CentOS with the below commands**<br>
-sudo yum install -y yum-utils device-mapper-persistent-data lvm2<br>
-sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo<br>
-sudo yum install docker-ce<br>
+1. sudo yum install -y yum-utils device-mapper-persistent-data lvm2<br>
+1. sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo<br>
+1. sudo yum install docker-ce<br>
 
 **Listing docker images**<br>
 docker images<br>
