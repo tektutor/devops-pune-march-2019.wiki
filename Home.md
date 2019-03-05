@@ -1,75 +1,64 @@
-Welcome to the **devops-pune-march-2019 wiki!**
+**Welcome to the devops-pune-march-2019 wiki!**
 
-**You can check my blog for useful technical articles**
+**You can check my blog for useful technical articles**<br>
 http://tektutor.org/blog
 
-**You may also subscribe to my YouTube channel below**
+**You may also subscribe to my YouTube channel below**<br>
 https://www.youtube.com/user/BulletJegan/videos
 
-**You can install Docker latest version on Ubuntu with the below commands**
-sudo apt-get update
-sudo apt-get install \
-    apt-transport-https \
-    ca-certificates \
-    curl \
-    gnupg-agent \
-    software-properties-common
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-sudo add-apt-repository \
-   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-   $(lsb_release -cs) \
-   stable"
-sudo apt-get update
-sudo apt-get install docker-ce
+**You can install Docker latest version on Ubuntu with the below commands**<br>
 
-**You can install Docker latest version on CentOS with the below commands**
-sudo yum install -y yum-utils \
-  device-mapper-persistent-data \
-  lvm2
-sudo yum-config-manager \
-    --add-repo \
-    https://download.docker.com/linux/centos/docker-ce.repo
-sudo yum install docker-ce
+sudo apt-get update<br>
+sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common<br>
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -<br>
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"<br>
+sudo apt-get update<br>
+sudo apt-get install docker-ce<br>
 
-**Listing docker images**
-docker images
+**You can install Docker latest version on CentOS with the below commands**<br>
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2<br>
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo<br>
+sudo yum install docker-ce<br>
 
-**Deleting a docker image**
+**Listing docker images**<br>
+docker images<br>
+
+**Deleting a docker image**<br>
 docker rmi ubuntu
 
-**Pulling/Downloading a docker image from hub.docker.com docker remote registry**
-docker pull hello-world
+**Pulling/Downloading a docker image from hub.docker.com docker remote registry**<br>
+docker pull hello-world<br>
 
-**Creating a new container in the foreground mode**
-docker run -it --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash
+**Creating a new container in the foreground mode**<br>
+docker run -it --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash<br>
 
-**Creating a new container in the background/daemon mode**
-docker run -dit --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash
+**Creating a new container in the background/daemon mode**<br>
+docker run -dit --name ubuntu1 --hostname ubuntu1 ubuntu /bin/bash<br>
 
-**Listing only currently running containers**
-docker ps 
+**Listing only currently running containers**<br>
+docker ps<br>
 
-**Listing only currently running container ids**
-docker ps -q
+**Listing only currently running container ids**<br>
+docker ps -q<br>
 
-**Listing all containers including the exited ones**
-docker ps -a
+**Listing all containers including the exited ones**<br>
+docker ps -a<br>
 
-**Listing all container ids including the exited ones**
-docker ps -aq
+**Listing all container ids including the exited ones**<br>
+docker ps -aq<br>
 
-**Finding the IP adress of a container**
-docker inspect ubuntu1 | grep IPA
-docker inspect -f {{.NetworkSettings.IPAddress}} ubuntu1
+**Finding the IP adress of a container**<br>
+docker inspect ubuntu1 | grep IPA<br>
+docker inspect -f {{.NetworkSettings.IPAddress}} ubuntu1<br>
 
-**Building a docker image from a Dockerfile**
-docker build -t tektutor/ansible-ubuntu .
+**Building a docker image from a Dockerfile**<br>
+docker build -t tektutor/ansible-ubuntu .<br>
 
-**Deleting a currently running container graciously**
-docker stop ubuntu1 && docker rm ubuntu1
+**Deleting a currently running container graciously**<br>
+docker stop ubuntu1 && docker rm ubuntu1<br>
 
-**Deleting multiple containers graciously**
-docker stop $(docker ps -q) && docker rm $(docker ps -aq)
+**Deleting multiple containers graciously**<br>
+docker stop $(docker ps -q) && docker rm $(docker ps -aq)<br>
 
-**Deleting an image**
-docker rmi hello-world
+**Deleting an image**<br>
+docker rmi hello-world<br>
