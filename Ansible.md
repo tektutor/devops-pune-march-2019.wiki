@@ -1,6 +1,6 @@
 # Frequently used Ansible commands
 
-**Installing Ansible in Ubuntu 16.04 or later (64-bit OS) **
+**Installing Ansible in Ubuntu 16.04 or later (64-bit OS)**
 1. sudo apt-get update
 1. sudo apt-get install software-properties-common
 1. sudo apt-add-repository --yes --update ppa:ansible/ansible
